@@ -32,3 +32,6 @@ One patient can have multiple appointments. `appointments.patient_id` references
 - UPDATE and DELETE
 
 All patient records in this project are fictional sample data. Do not use real patient information.
+
+## Star
+If you liked this project please hit with a star on my github profile!!
